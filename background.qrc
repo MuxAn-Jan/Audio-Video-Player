@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/">
+        <file>image/2f11172a9541f9d2a2ed95fcf7991cdc.png</file>
+        <file>image/c484d24e984b01ee2ac755909a0bd39b.png</file>
+        <file>image/image1.png</file>
+        <file>image/moon.png</file>
+        <file>image/image.png</file>
+        <file>back/registerback.png</file>
+        <file>back/welcome.png</file>
+    </qresource>
+</RCC>
